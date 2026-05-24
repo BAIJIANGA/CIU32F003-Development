@@ -1,0 +1,3 @@
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_flash.c:55:14:std_flash_erase	8	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_flash.c:90:14:std_flash_word_program	8	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_flash.c:133:14:std_flash_option_bytes_config	32	static

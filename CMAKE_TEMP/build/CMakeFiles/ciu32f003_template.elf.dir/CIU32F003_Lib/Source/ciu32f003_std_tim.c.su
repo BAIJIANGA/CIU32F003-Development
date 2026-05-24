@@ -1,0 +1,11 @@
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include/ciu32f003_std_tim.h:1247:22:std_tim_set_ocmode	12	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include/ciu32f003_std_tim.h:1295:22:std_tim_set_ccx_value	8	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:51:6:std_tim_init	8	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:88:6:std_tim_deinit	0	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:106:6:std_tim_struct_init	0	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:125:6:std_tim_input_capture_init	20	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:149:6:std_tim_input_capture_struct_init	0	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:169:6:std_tim_output_compare_init	24	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:208:6:std_tim_output_compare_struct_init	0	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:227:6:std_tim_bdt_init	8	static
+C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c:246:6:std_tim_bdt_struct_init	0	static

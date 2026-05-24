@@ -1,0 +1,26 @@
+# ninja log v7
+34	449	8011630939408756	CMakeFiles/ciu32f003_template.elf.dir/CMSIS/Device/Startup/gcc/startup_ciu32f003.s.obj	b9da63f7e21bb467
+24	512	8011630939308753	CMakeFiles/ciu32f003_template.elf.dir/CMSIS/Device/system_ciu32f003.c.obj	82112b82a337e437
+3	676	8011630939098748	CMakeFiles/ciu32f003_template.elf.dir/Source/main.c.obj	26e2df6198f9e161
+15	691	8011630939218761	CMakeFiles/ciu32f003_template.elf.dir/Source/common.c.obj	8990c6d850f8d672
+44	844	8011630939508769	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std.c.obj	3baab245f4a21f7c
+123	861	8011630940298751	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_i2c.c.obj	98ea88cf50167738
+109	877	8011630940188769	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_gpio.c.obj	130df9e261647764
+138	942	8011630940458738	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_lptim.c.obj	1cf8b3793f1b04b1
+91	949	8011630939978733	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_exti.c.obj	ef1beb09923b1825
+54	967	8011630939599789	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_adc.c.obj	1995630a6de2b40b
+76	983	8011630939828758	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_crc.c.obj	285ab265d658f652
+66	1008	8011630939728764	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_comp.c.obj	399dd941014c17d4
+256	1022	8011630942108773	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_spi.c.obj	3ce0adf462bce81
+342	1084	8011630942478750	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_uart.c.obj	b80618129406a468
+151	1086	8011630941028735	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_pmu.c.obj	264c04cd3f7c901c
+100	1087	8011630940068753	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_flash.c.obj	b0682ea42711a9d4
+320	1088	8011630942368771	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_tim.c.obj	1cb36cf051f5f6d1
+206	1092	8011630941288735	CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_rcc.c.obj	4b742a7f80887adc
+1093	1437	8011630949988767	ciu32f003_template.elf	26aef614228d5158
+3	187	8011642361563765	CMakeFiles/ciu32f003_template.elf.dir/Source/main.c.obj	26e2df6198f9e161
+188	485	8011642363403777	ciu32f003_template.elf	26aef614228d5158
+3	185	8011671593601422	CMakeFiles/ciu32f003_template.elf.dir/Source/main.c.obj	26e2df6198f9e161
+186	474	8011671595421438	ciu32f003_template.elf	26aef614228d5158
+3	230	8011672010708392	CMakeFiles/ciu32f003_template.elf.dir/Source/main.c.obj	26e2df6198f9e161
+231	515	8011672012982102	ciu32f003_template.elf	26aef614228d5158

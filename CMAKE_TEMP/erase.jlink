@@ -1,0 +1,6 @@
+device Cortex-M0+
+si SWD
+speed 4000
+connect
+erase
+exit

@@ -1,0 +1,8 @@
+device Cortex-M0+
+si SWD
+speed 4000
+connect
+loadfile build/ciu32f003_template.hex
+r
+g
+exit

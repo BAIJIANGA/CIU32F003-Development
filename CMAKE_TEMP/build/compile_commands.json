@@ -1,0 +1,110 @@
+[
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\Source\\main.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\Source\\main.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/Source/main.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/Source/main.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\Source\\common.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\Source\\common.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/Source/common.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/Source/common.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CMSIS\\Device\\system_ciu32f003.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CMSIS\\Device\\system_ciu32f003.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device/system_ciu32f003.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CMSIS/Device/system_ciu32f003.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CMSIS\\Device\\Startup\\gcc\\startup_ciu32f003.s.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CMSIS\\Device\\Startup\\gcc\\startup_ciu32f003.s",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device/Startup/gcc/startup_ciu32f003.s",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CMSIS/Device/Startup/gcc/startup_ciu32f003.s.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_adc.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_adc.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_adc.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_adc.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_comp.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_comp.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_comp.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_comp.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_crc.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_crc.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_crc.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_crc.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_exti.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_exti.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_exti.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_exti.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_flash.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_flash.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_flash.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_flash.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_gpio.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_gpio.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_gpio.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_gpio.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_i2c.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_i2c.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_i2c.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_i2c.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_lptim.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_lptim.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_lptim.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_lptim.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_pmu.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_pmu.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_pmu.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_pmu.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_rcc.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_rcc.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_rcc.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_rcc.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_spi.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_spi.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_spi.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_spi.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_tim.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_tim.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_tim.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_tim.c.obj"
+},
+{
+  "directory": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build",
+  "command": "D:\\GCC\\xpack-arm-none-eabi-gcc-13.2.1-1.1\\bin\\arm-none-eabi-gcc.exe -DCIU32F003 -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Include -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Core -IC:/Users/BaiJiang/Desktop/CMAKE_TEMP/CMSIS/Device -g -mcpu=cortex-m0plus -mthumb -mfloat-abi=soft -Wall -Wextra -Wno-unused-parameter -fdata-sections -ffunction-sections -fstack-usage -std=gnu11 -Og -g3 -o CMakeFiles\\ciu32f003_template.elf.dir\\CIU32F003_Lib\\Source\\ciu32f003_std_uart.c.obj -c C:\\Users\\BaiJiang\\Desktop\\CMAKE_TEMP\\CIU32F003_Lib\\Source\\ciu32f003_std_uart.c",
+  "file": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/CIU32F003_Lib/Source/ciu32f003_std_uart.c",
+  "output": "C:/Users/BaiJiang/Desktop/CMAKE_TEMP/build/CMakeFiles/ciu32f003_template.elf.dir/CIU32F003_Lib/Source/ciu32f003_std_uart.c.obj"
+}
+]

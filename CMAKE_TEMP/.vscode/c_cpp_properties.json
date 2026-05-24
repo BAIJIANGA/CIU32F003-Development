@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "CIU32F003 (ARM GCC)",
+            "includePath": [
+                "${workspaceFolder}/Include",
+                "${workspaceFolder}/CIU32F003_Lib/Include",
+                "${workspaceFolder}/CMSIS/Core",
+                "${workspaceFolder}/CMSIS/Device"
+            ],
+            "defines": [
+                "CIU32F003",
+                "__VTOR_PRESENT=1U",
+                "__GNUC__",
+                "DEBUG"
+            ],
+            "cStandard": "gnu11",
+            "intelliSenseMode": "linux-gcc-arm",
+            "compilerPath": "arm-none-eabi-gcc"
+        }
+    ],
+    "version": 4
+}

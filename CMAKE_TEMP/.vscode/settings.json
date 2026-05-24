@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.s": "arm",
+        "*.ld": "linkerscript",
+        "main.h": "c",
+        "common.h": "c",
+        "ciu32f003_std.h": "c"
+    },
+    "editor.formatOnSave": false,
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools"
+}
